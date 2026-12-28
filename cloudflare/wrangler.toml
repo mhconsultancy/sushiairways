@@ -1,0 +1,27 @@
+name = "sushi-airways"
+main = "worker.mjs"
+compatibility_date = "2026-12-28"
+
+[assets]
+directory = "../dist"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[vars]
+LEAD_NOTIFICATION_FROM = "leads@sushiairways.com"
+LEAD_NOTIFICATION_TO = "sushiairways2016@gmail.com"
+TURNSTILE_SITE_KEY = "REPLACE_WITH_YOUR_TURNSTILE_SITE_KEY"
+
+[[d1_databases]]
+binding = "LEADS_DB"
+database_name = "sushi-airways-leads"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[[send_email]]
+name = "EMAIL"
+destination_address = "sushiairways2016@gmail.com"
+allowed_sender_addresses = ["leads@sushiairways.com"]
+
+[triggers]
+crons = ["*/15 * * * *"]

@@ -1,0 +1,197 @@
+@starters|Starters, salads & carpaccio
+#Boarding bites|10
+Rice|3|Steamed short-grain rice.
+Edamame|4|Lightly salted soybeans.
+Miso Soup|4|Classic Japanese soup with umami-rich miso.
+Chawanmushi|6|Silky steamed egg custard.
+Agedashi Tofu|6|Crispy tofu in a savoury dashi broth.
+Tako Wasabi|6|Marinated octopus with wasabi.
+Gyoza|8|Deep-fried chicken and vegetable dumplings.
+Salmon Skin|8|Crispy salmon skin.
+Ebi Fry|12|Golden breaded prawns.
+Chicken Karaage|12|Japanese-style fried chicken.
+Ika Geso Karaage|16|Crispy fried squid tentacles.
+Soft Shell Crab|18|Crispy whole soft shell crab.
+Mile High Munchies|38|Sharing platter of gyoza, chicken karaage, salmon skin and ika geso karaage.
+#Salads|8
+Kani Salad|14|Shredded snow crab sticks, crisp greens and Japanese dressing.
+Ebi Salad|18|Prawns, crisp greens and Japanese dressing.
+Salmon Salad|20|Fresh salmon, mixed greens and house dressing.
+Soft Shell Crab Salad|24|Crispy soft shell crab, crisp greens and house dressing.
+Hamachi Salad|26|Hamachi slices, crisp greens and house dressing.
+Salmon with Ikura Salad|30|Salmon, salmon roe and crisp greens.
+#Carpaccio|8
+Salmon Carpaccio|20|Thinly sliced salmon with citrus dressing.
+Hamachi Carpaccio|26|Thinly sliced hamachi with citrus dressing.
+@sushi|Sushi & sashimi
+#First class exclusives|4
+Sushi Flight 888|88|A selection of 8 premium sushi varieties.
+Sashimi Flight 777|108|7 premium sashimi varieties, 3 pieces of each.
+#Sashimi|12
+Salmon|15|Fresh, buttery salmon.
+Salmon Belly|18|Rich and silky salmon belly.
+Amaebi|15|Japanese sweet prawn.
+Hamachi|20|Yellowtail with a clean, delicate taste.
+Nama Hotate|26|Raw scallop with a sweet, creamy finish.
+Ikura|26|Salmon roe.
+Uni|32|Sea urchin with rich umami.
+Maguro Akami|24|Lean bluefin tuna.
+Maguro Chutoro|36|Marbled fatty bluefin tuna.
+Maguro Otoro|46|Rich, fatty bluefin tuna.
+#Sashimi flights|12
+Salmon Flight 333|28|Salmon sashimi, salmon belly and aburi salmon.
+Sashimi Flight for Two|42|Salmon, amaebi, hotate, hamachi and akami.
+Salmon Royale Flight|55|5 pieces of salmon sashimi, 5 pieces of salmon belly and ikura.
+#Nigiri|14
+Salmon|8|Fresh, buttery salmon.
+Aburi Salmon|9|Lightly torched salmon.
+Spicy Salmon|9|Salmon with spicy mayo.
+Aburi Salmon with Mentai|10|Torched salmon with creamy mentai.
+Salmon Belly|10|Rich and silky salmon belly.
+Maguro Akami|14|Lean bluefin tuna.
+Maguro Chutoro|24|Rich, tender marbled tuna.
+Maguro Otoro|32|Extra fatty tuna.
+Tamago|5|Sweet Japanese omelette.
+Kani|6|Delicate crab stick.
+Hamachi|10|Yellowtail.
+Amaebi|10|Sweet prawn.
+Unagi|12|Grilled eel with a savoury glaze.
+Nama Hotate|16|Fresh scallop.
+Aburi Hotate|16|Torched scallop.
+#Maki rolls|16
+Tamago Maki|5|Japanese omelette roll.
+Cucumber Maki|5|Crisp cucumber roll.
+Kani Maki|6|Crab stick roll.
+Salmon Maki|8|Fresh salmon roll.
+Tekka Maki|14|Tuna roll.
+Ebi Maki|16|Prawn roll.
+Negitoro Maki|18|Minced fatty tuna with spring onion.
+Unagi Maki|18|Grilled eel roll with savoury glaze.
+California Maki|20|Salmon, tamago and cucumber roll.
+Soft Shell Crab Maki|22|Crispy soft shell crab, greens and mayo.
+Spicy Salmon Maki|26|Salmon with spicy mayo.
+Double Salmon Maki|32|Fresh salmon and salmon belly.
+Spicy Akami Maki|34|Lean tuna with a spicy kick.
+#Gunkan|18
+Tobiko|6|Flying fish roe.
+Snow Crab Meat with Tobiko|10|Snow crab meat topped with tobiko.
+Ikura|20|Salmon roe.
+Uni|28|Premium sea urchin.
+#Hand rolls|18
+Salmon Hand Roll|8|Fresh salmon.
+California Hand Roll|10|Salmon, tamago and cucumber.
+Tekka Hand Roll|14|Lean tuna.
+Negitoro Hand Roll|16|Minced fatty tuna with spring onion.
+Salmon Ikura Hand Roll|22|Salmon and ikura.
+Uni Hand Roll|28|Premium sea urchin.
+@grill|Seafood & grill
+#Ocean to sky|6
+Oyster|8
+Oyster (3x)|21
+Grilled Prawns with Mentai Sauce|18
+Chilli Crab|88
+Lobster with Uni Sauce|98
+#Jetstream grill|20
+Chicken Yakitori|12|Grilled chicken skewers with teriyaki glaze.
+Salmon Shioyaki|18|Grilled salmon with sea salt.
+Salmon Teriyaki|18|Grilled salmon with teriyaki glaze.
+Salmon Mentai Kabayaki|20|Grilled salmon with creamy mentai and kabayaki glaze.
+Saikoro Steak|28|Diced steak with a savoury sauce.
+Unagi Kabayaki|32|Grilled eel with kabayaki sauce.
+@bowls|Rice bowls & noodles
+#Donburi (rice bowls)|24
+Chicken Teriyaki Don|16|Grilled chicken with teriyaki sauce.
+Salmon Teriyaki Don|18|Grilled salmon with teriyaki sauce.
+Gyu Don|20|Tender beef slices over rice.
+Salmon Don|22|Fresh salmon sashimi over rice.
+Unagi Don|24|Grilled eel with a savoury glaze.
+Chilli Crab Don|26|Crab in a mildly spicy chilli sauce.
+Hamachi Don|28|Fresh hamachi sashimi over rice.
+Kaisen Don|30|Premium seafood over rice.
+Tokusen Salmon Don|30|Salmon sashimi, salmon belly and torched salmon.
+Aburi Kaisen Don|32|Lightly torched premium seafood over rice.
+Tekka Don|32|Premium tuna sashimi over rice.
+Bara Chirashi Don|35|Mixed fish, salmon roe and flying fish roe.
+Salmon Ikura Don|35|Fresh salmon sashimi and salmon roe.
+#Soba|22
+Flying Soba|32|Chilled soba presented in a gravity-defying style, with 5 pieces of salmon sashimi.
+Triple Takeoff Cha Soba|18|Chilled green tea soba with 3 pieces of your choice of side: chicken karaage, ebi fry, chicken yakitori or gyoza.
+#Captain's Shoyu Ramen|22|Classic ramen in a savoury soy sauce-based broth.
+Chicken|18
+Chicken Karaage|18
+Chicken Yakitori|18
+Ebi Fry|18
+Gyoza|18
+Beef|22
+Seafood|24
+@omakase|Omakase
+#The Captain's Omakase Experience|3|A chef-curated selection of seasonal Japanese ingredients. Booking at least 3 days in advance is highly recommended. A non-refundable 20% deposit is required to secure the reservation.
+12-Dish First Class Experience|200
+15-Dish Captain's Signature Experience|250
+@kids|Kids' meals
+#Junior Flyers' Club|24|Served with Yakult and dessert.
+Chicken Teriyaki Don|10
+Chicken Karaage Don|10
+Salmon Teriyaki Don|12
+Beef Yakiniku Don|12
+Unagi Don|15
+@dessert|Desserts
+#Sweet landing|26
+Chocolate Fondant|6|Rich chocolate cake with a molten centre.
+S'mores Brownie|6|Chocolate brownie with marshmallow.
+Bread Butter Pudding|10|Classic rich bread pudding.
+Apple Crumble|12|Sweet apple filling and crumble topping.
+Pecan Pie|12|Classic pie with pecan filling.
+Ondeh-Ondeh Cake|12|Pandan-inspired cake with coconut and gula melaka.
+Lemon Meringue|12|Tangy lemon with light, sweet meringue.
+@drinks|Non-alcoholic drinks
+#Thirst quenchers|28
+Ocha|Hot:3;Cold:3
+Yuzu|Hot:6;Cold:6
+Mineral Water|Cold:3
+Canned Beverages|Cold:5|Coke, Coke Zero or Sprite.
+Tropical Mango|Cold:9
+#Fresh fruit juice|28
+Lemonade Mint|Cold:10
+Orange|Cold:10
+Watermelon|Cold:10
+Green Apple|Cold:10
+#Coffee|28
+Single Espresso|Hot:5
+Double Espresso|Hot:6
+Americano|Hot:7;Cold:7
+Flat White|Hot:7
+Caffe Latte|Hot:8;Cold:8
+Vanilla Latte|Hot:9;Cold:9
+Cappuccino|Hot:8;Cold:8
+Biscoff Latte|Hot:9;Cold:9
+Caffe Mocha|Hot:9;Cold:9
+Caramel Macchiato|Hot:9;Cold:9
+#Coffee-free|28
+Chocolate|Hot:8;Cold:8
+Cinnamon Milk|Hot:8;Cold:8
+Iced Irish Chocolate Mint|Cold:10
+Iced Chocolate Hazelnut|Cold:10
+@bar|The in-flight bar
+#Beers on board|B1
+Asahi|12
+Tiger|12
+Corona|12
+Bucket of 5|50
+#Wines|B1
+Tempus Two Silver Series Shiraz|Glass:12;Bottle:65
+McGuigan Private Bin Chardonnay|Glass:12;Bottle:65
+Zonin Prosecco Special Cuvée|Glass:12;Bottle:65
+#The sake flight|B1
+Dassai 45|300ml:58;720ml:118
+#Cocktails at altitude|B2
+Snowball|14|Advocaat and sparkling lemonade with a citrus finish.
+Suntory Highball|18|Japanese whisky and sparkling soda.
+Sakura Lychee Martini|20|Cherry blossom and lychee.
+Strawberry Daiquiri|20|Rum, strawberries and citrus.
+Yuzu Gin Sour|22|Gin and yuzu.
+Mojito|18|White rum, mint, lime and soda.
+Sex on the Beach|20|Vodka, peach schnapps, orange and cranberry juice.
+Shiso Cucumber Cooler|20|Shiso and cucumber.
+Yuzu Margarita|22|Classic margarita with Japanese yuzu.
+Singapore Sling|22|Gin-based cocktail with tropical fruit flavours and cherry.

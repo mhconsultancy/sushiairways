@@ -1,0 +1,1922 @@
+{
+  "currency": "SGD",
+  "priceNote": "All prices are subject to 10% service charge and prevailing government taxes.",
+  "categories": [
+    {
+      "id": "starters",
+      "title": "Starters, salads & carpaccio",
+      "groups": [
+        {
+          "title": "Boarding bites",
+          "sourcePage": "10",
+          "note": "",
+          "items": [
+            {
+              "name": "Rice",
+              "description": "Steamed short-grain rice.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 3
+                }
+              ]
+            },
+            {
+              "name": "Edamame",
+              "description": "Lightly salted soybeans.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 4
+                }
+              ]
+            },
+            {
+              "name": "Miso Soup",
+              "description": "Classic Japanese soup with umami-rich miso.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 4
+                }
+              ]
+            },
+            {
+              "name": "Chawanmushi",
+              "description": "Silky steamed egg custard.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 6
+                }
+              ]
+            },
+            {
+              "name": "Agedashi Tofu",
+              "description": "Crispy tofu in a savoury dashi broth.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 6
+                }
+              ]
+            },
+            {
+              "name": "Tako Wasabi",
+              "description": "Marinated octopus with wasabi.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 6
+                }
+              ]
+            },
+            {
+              "name": "Gyoza",
+              "description": "Deep-fried chicken and vegetable dumplings.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 8
+                }
+              ]
+            },
+            {
+              "name": "Salmon Skin",
+              "description": "Crispy salmon skin.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 8
+                }
+              ]
+            },
+            {
+              "name": "Ebi Fry",
+              "description": "Golden breaded prawns.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 12
+                }
+              ]
+            },
+            {
+              "name": "Chicken Karaage",
+              "description": "Japanese-style fried chicken.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 12
+                }
+              ]
+            },
+            {
+              "name": "Ika Geso Karaage",
+              "description": "Crispy fried squid tentacles.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 16
+                }
+              ]
+            },
+            {
+              "name": "Soft Shell Crab",
+              "description": "Crispy whole soft shell crab.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 18
+                }
+              ]
+            },
+            {
+              "name": "Mile High Munchies",
+              "description": "Sharing platter of gyoza, chicken karaage, salmon skin and ika geso karaage.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 38
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Salads",
+          "sourcePage": "8",
+          "note": "",
+          "items": [
+            {
+              "name": "Kani Salad",
+              "description": "Shredded snow crab sticks, crisp greens and Japanese dressing.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 14
+                }
+              ]
+            },
+            {
+              "name": "Ebi Salad",
+              "description": "Prawns, crisp greens and Japanese dressing.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 18
+                }
+              ]
+            },
+            {
+              "name": "Salmon Salad",
+              "description": "Fresh salmon, mixed greens and house dressing.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 20
+                }
+              ]
+            },
+            {
+              "name": "Soft Shell Crab Salad",
+              "description": "Crispy soft shell crab, crisp greens and house dressing.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 24
+                }
+              ]
+            },
+            {
+              "name": "Hamachi Salad",
+              "description": "Hamachi slices, crisp greens and house dressing.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 26
+                }
+              ]
+            },
+            {
+              "name": "Salmon with Ikura Salad",
+              "description": "Salmon, salmon roe and crisp greens.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Carpaccio",
+          "sourcePage": "8",
+          "note": "",
+          "items": [
+            {
+              "name": "Salmon Carpaccio",
+              "description": "Thinly sliced salmon with citrus dressing.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 20
+                }
+              ]
+            },
+            {
+              "name": "Hamachi Carpaccio",
+              "description": "Thinly sliced hamachi with citrus dressing.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 26
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sushi",
+      "title": "Sushi & sashimi",
+      "groups": [
+        {
+          "title": "First class exclusives",
+          "sourcePage": "4",
+          "note": "",
+          "items": [
+            {
+              "name": "Sushi Flight 888",
+              "description": "A selection of 8 premium sushi varieties.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 88
+                }
+              ]
+            },
+            {
+              "name": "Sashimi Flight 777",
+              "description": "7 premium sashimi varieties, 3 pieces of each.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 108
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sashimi",
+          "sourcePage": "12",
+          "note": "",
+          "items": [
+            {
+              "name": "Salmon",
+              "description": "Fresh, buttery salmon.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 15
+                }
+              ]
+            },
+            {
+              "name": "Salmon Belly",
+              "description": "Rich and silky salmon belly.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 18
+                }
+              ]
+            },
+            {
+              "name": "Amaebi",
+              "description": "Japanese sweet prawn.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 15
+                }
+              ]
+            },
+            {
+              "name": "Hamachi",
+              "description": "Yellowtail with a clean, delicate taste.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 20
+                }
+              ]
+            },
+            {
+              "name": "Nama Hotate",
+              "description": "Raw scallop with a sweet, creamy finish.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 26
+                }
+              ]
+            },
+            {
+              "name": "Ikura",
+              "description": "Salmon roe.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 26
+                }
+              ]
+            },
+            {
+              "name": "Uni",
+              "description": "Sea urchin with rich umami.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 32
+                }
+              ]
+            },
+            {
+              "name": "Maguro Akami",
+              "description": "Lean bluefin tuna.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 24
+                }
+              ]
+            },
+            {
+              "name": "Maguro Chutoro",
+              "description": "Marbled fatty bluefin tuna.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 36
+                }
+              ]
+            },
+            {
+              "name": "Maguro Otoro",
+              "description": "Rich, fatty bluefin tuna.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sashimi flights",
+          "sourcePage": "12",
+          "note": "",
+          "items": [
+            {
+              "name": "Salmon Flight 333",
+              "description": "Salmon sashimi, salmon belly and aburi salmon.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 28
+                }
+              ]
+            },
+            {
+              "name": "Sashimi Flight for Two",
+              "description": "Salmon, amaebi, hotate, hamachi and akami.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 42
+                }
+              ]
+            },
+            {
+              "name": "Salmon Royale Flight",
+              "description": "5 pieces of salmon sashimi, 5 pieces of salmon belly and ikura.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 55
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Nigiri",
+          "sourcePage": "14",
+          "note": "",
+          "items": [
+            {
+              "name": "Salmon",
+              "description": "Fresh, buttery salmon.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 8
+                }
+              ]
+            },
+            {
+              "name": "Aburi Salmon",
+              "description": "Lightly torched salmon.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 9
+                }
+              ]
+            },
+            {
+              "name": "Spicy Salmon",
+              "description": "Salmon with spicy mayo.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 9
+                }
+              ]
+            },
+            {
+              "name": "Aburi Salmon with Mentai",
+              "description": "Torched salmon with creamy mentai.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 10
+                }
+              ]
+            },
+            {
+              "name": "Salmon Belly",
+              "description": "Rich and silky salmon belly.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 10
+                }
+              ]
+            },
+            {
+              "name": "Maguro Akami",
+              "description": "Lean bluefin tuna.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 14
+                }
+              ]
+            },
+            {
+              "name": "Maguro Chutoro",
+              "description": "Rich, tender marbled tuna.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 24
+                }
+              ]
+            },
+            {
+              "name": "Maguro Otoro",
+              "description": "Extra fatty tuna.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 32
+                }
+              ]
+            },
+            {
+              "name": "Tamago",
+              "description": "Sweet Japanese omelette.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 5
+                }
+              ]
+            },
+            {
+              "name": "Kani",
+              "description": "Delicate crab stick.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 6
+                }
+              ]
+            },
+            {
+              "name": "Hamachi",
+              "description": "Yellowtail.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 10
+                }
+              ]
+            },
+            {
+              "name": "Amaebi",
+              "description": "Sweet prawn.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 10
+                }
+              ]
+            },
+            {
+              "name": "Unagi",
+              "description": "Grilled eel with a savoury glaze.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 12
+                }
+              ]
+            },
+            {
+              "name": "Nama Hotate",
+              "description": "Fresh scallop.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 16
+                }
+              ]
+            },
+            {
+              "name": "Aburi Hotate",
+              "description": "Torched scallop.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Maki rolls",
+          "sourcePage": "16",
+          "note": "",
+          "items": [
+            {
+              "name": "Tamago Maki",
+              "description": "Japanese omelette roll.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 5
+                }
+              ]
+            },
+            {
+              "name": "Cucumber Maki",
+              "description": "Crisp cucumber roll.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 5
+                }
+              ]
+            },
+            {
+              "name": "Kani Maki",
+              "description": "Crab stick roll.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 6
+                }
+              ]
+            },
+            {
+              "name": "Salmon Maki",
+              "description": "Fresh salmon roll.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 8
+                }
+              ]
+            },
+            {
+              "name": "Tekka Maki",
+              "description": "Tuna roll.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 14
+                }
+              ]
+            },
+            {
+              "name": "Ebi Maki",
+              "description": "Prawn roll.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 16
+                }
+              ]
+            },
+            {
+              "name": "Negitoro Maki",
+              "description": "Minced fatty tuna with spring onion.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 18
+                }
+              ]
+            },
+            {
+              "name": "Unagi Maki",
+              "description": "Grilled eel roll with savoury glaze.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 18
+                }
+              ]
+            },
+            {
+              "name": "California Maki",
+              "description": "Salmon, tamago and cucumber roll.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 20
+                }
+              ]
+            },
+            {
+              "name": "Soft Shell Crab Maki",
+              "description": "Crispy soft shell crab, greens and mayo.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 22
+                }
+              ]
+            },
+            {
+              "name": "Spicy Salmon Maki",
+              "description": "Salmon with spicy mayo.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 26
+                }
+              ]
+            },
+            {
+              "name": "Double Salmon Maki",
+              "description": "Fresh salmon and salmon belly.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 32
+                }
+              ]
+            },
+            {
+              "name": "Spicy Akami Maki",
+              "description": "Lean tuna with a spicy kick.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Gunkan",
+          "sourcePage": "18",
+          "note": "",
+          "items": [
+            {
+              "name": "Tobiko",
+              "description": "Flying fish roe.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 6
+                }
+              ]
+            },
+            {
+              "name": "Snow Crab Meat with Tobiko",
+              "description": "Snow crab meat topped with tobiko.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 10
+                }
+              ]
+            },
+            {
+              "name": "Ikura",
+              "description": "Salmon roe.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 20
+                }
+              ]
+            },
+            {
+              "name": "Uni",
+              "description": "Premium sea urchin.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Hand rolls",
+          "sourcePage": "18",
+          "note": "",
+          "items": [
+            {
+              "name": "Salmon Hand Roll",
+              "description": "Fresh salmon.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 8
+                }
+              ]
+            },
+            {
+              "name": "California Hand Roll",
+              "description": "Salmon, tamago and cucumber.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 10
+                }
+              ]
+            },
+            {
+              "name": "Tekka Hand Roll",
+              "description": "Lean tuna.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 14
+                }
+              ]
+            },
+            {
+              "name": "Negitoro Hand Roll",
+              "description": "Minced fatty tuna with spring onion.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 16
+                }
+              ]
+            },
+            {
+              "name": "Salmon Ikura Hand Roll",
+              "description": "Salmon and ikura.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 22
+                }
+              ]
+            },
+            {
+              "name": "Uni Hand Roll",
+              "description": "Premium sea urchin.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 28
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grill",
+      "title": "Seafood & grill",
+      "groups": [
+        {
+          "title": "Ocean to sky",
+          "sourcePage": "6",
+          "note": "",
+          "items": [
+            {
+              "name": "Oyster",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 8
+                }
+              ]
+            },
+            {
+              "name": "Oyster (3x)",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 21
+                }
+              ]
+            },
+            {
+              "name": "Grilled Prawns with Mentai Sauce",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 18
+                }
+              ]
+            },
+            {
+              "name": "Chilli Crab",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 88
+                }
+              ]
+            },
+            {
+              "name": "Lobster with Uni Sauce",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 98
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Jetstream grill",
+          "sourcePage": "20",
+          "note": "",
+          "items": [
+            {
+              "name": "Chicken Yakitori",
+              "description": "Grilled chicken skewers with teriyaki glaze.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 12
+                }
+              ]
+            },
+            {
+              "name": "Salmon Shioyaki",
+              "description": "Grilled salmon with sea salt.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 18
+                }
+              ]
+            },
+            {
+              "name": "Salmon Teriyaki",
+              "description": "Grilled salmon with teriyaki glaze.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 18
+                }
+              ]
+            },
+            {
+              "name": "Salmon Mentai Kabayaki",
+              "description": "Grilled salmon with creamy mentai and kabayaki glaze.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 20
+                }
+              ]
+            },
+            {
+              "name": "Saikoro Steak",
+              "description": "Diced steak with a savoury sauce.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 28
+                }
+              ]
+            },
+            {
+              "name": "Unagi Kabayaki",
+              "description": "Grilled eel with kabayaki sauce.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 32
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bowls",
+      "title": "Rice bowls & noodles",
+      "groups": [
+        {
+          "title": "Donburi (rice bowls)",
+          "sourcePage": "24",
+          "note": "",
+          "items": [
+            {
+              "name": "Chicken Teriyaki Don",
+              "description": "Grilled chicken with teriyaki sauce.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 16
+                }
+              ]
+            },
+            {
+              "name": "Salmon Teriyaki Don",
+              "description": "Grilled salmon with teriyaki sauce.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 18
+                }
+              ]
+            },
+            {
+              "name": "Gyu Don",
+              "description": "Tender beef slices over rice.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 20
+                }
+              ]
+            },
+            {
+              "name": "Salmon Don",
+              "description": "Fresh salmon sashimi over rice.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 22
+                }
+              ]
+            },
+            {
+              "name": "Unagi Don",
+              "description": "Grilled eel with a savoury glaze.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 24
+                }
+              ]
+            },
+            {
+              "name": "Chilli Crab Don",
+              "description": "Crab in a mildly spicy chilli sauce.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 26
+                }
+              ]
+            },
+            {
+              "name": "Hamachi Don",
+              "description": "Fresh hamachi sashimi over rice.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 28
+                }
+              ]
+            },
+            {
+              "name": "Kaisen Don",
+              "description": "Premium seafood over rice.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 30
+                }
+              ]
+            },
+            {
+              "name": "Tokusen Salmon Don",
+              "description": "Salmon sashimi, salmon belly and torched salmon.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 30
+                }
+              ]
+            },
+            {
+              "name": "Aburi Kaisen Don",
+              "description": "Lightly torched premium seafood over rice.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 32
+                }
+              ]
+            },
+            {
+              "name": "Tekka Don",
+              "description": "Premium tuna sashimi over rice.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 32
+                }
+              ]
+            },
+            {
+              "name": "Bara Chirashi Don",
+              "description": "Mixed fish, salmon roe and flying fish roe.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 35
+                }
+              ]
+            },
+            {
+              "name": "Salmon Ikura Don",
+              "description": "Fresh salmon sashimi and salmon roe.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Soba",
+          "sourcePage": "22",
+          "note": "",
+          "items": [
+            {
+              "name": "Flying Soba",
+              "description": "Chilled soba presented in a gravity-defying style, with 5 pieces of salmon sashimi.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 32
+                }
+              ]
+            },
+            {
+              "name": "Triple Takeoff Cha Soba",
+              "description": "Chilled green tea soba with 3 pieces of your choice of side: chicken karaage, ebi fry, chicken yakitori or gyoza.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Captain's Shoyu Ramen",
+          "sourcePage": "22",
+          "note": "Classic ramen in a savoury soy sauce-based broth.",
+          "items": [
+            {
+              "name": "Chicken",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 18
+                }
+              ]
+            },
+            {
+              "name": "Chicken Karaage",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 18
+                }
+              ]
+            },
+            {
+              "name": "Chicken Yakitori",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 18
+                }
+              ]
+            },
+            {
+              "name": "Ebi Fry",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 18
+                }
+              ]
+            },
+            {
+              "name": "Gyoza",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 18
+                }
+              ]
+            },
+            {
+              "name": "Beef",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 22
+                }
+              ]
+            },
+            {
+              "name": "Seafood",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 24
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "omakase",
+      "title": "Omakase",
+      "groups": [
+        {
+          "title": "The Captain's Omakase Experience",
+          "sourcePage": "3",
+          "note": "A chef-curated selection of seasonal Japanese ingredients. Booking at least 3 days in advance is highly recommended. A non-refundable 20% deposit is required to secure the reservation.",
+          "items": [
+            {
+              "name": "12-Dish First Class Experience",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 200
+                }
+              ]
+            },
+            {
+              "name": "15-Dish Captain's Signature Experience",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 250
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kids' meals",
+      "groups": [
+        {
+          "title": "Junior Flyers' Club",
+          "sourcePage": "24",
+          "note": "Served with Yakult and dessert.",
+          "items": [
+            {
+              "name": "Chicken Teriyaki Don",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 10
+                }
+              ]
+            },
+            {
+              "name": "Chicken Karaage Don",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 10
+                }
+              ]
+            },
+            {
+              "name": "Salmon Teriyaki Don",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 12
+                }
+              ]
+            },
+            {
+              "name": "Beef Yakiniku Don",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 12
+                }
+              ]
+            },
+            {
+              "name": "Unagi Don",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 15
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dessert",
+      "title": "Desserts",
+      "groups": [
+        {
+          "title": "Sweet landing",
+          "sourcePage": "26",
+          "note": "",
+          "items": [
+            {
+              "name": "Chocolate Fondant",
+              "description": "Rich chocolate cake with a molten centre.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 6
+                }
+              ]
+            },
+            {
+              "name": "S'mores Brownie",
+              "description": "Chocolate brownie with marshmallow.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 6
+                }
+              ]
+            },
+            {
+              "name": "Bread Butter Pudding",
+              "description": "Classic rich bread pudding.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 10
+                }
+              ]
+            },
+            {
+              "name": "Apple Crumble",
+              "description": "Sweet apple filling and crumble topping.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 12
+                }
+              ]
+            },
+            {
+              "name": "Pecan Pie",
+              "description": "Classic pie with pecan filling.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 12
+                }
+              ]
+            },
+            {
+              "name": "Ondeh-Ondeh Cake",
+              "description": "Pandan-inspired cake with coconut and gula melaka.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 12
+                }
+              ]
+            },
+            {
+              "name": "Lemon Meringue",
+              "description": "Tangy lemon with light, sweet meringue.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 12
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Non-alcoholic drinks",
+      "groups": [
+        {
+          "title": "Thirst quenchers",
+          "sourcePage": "28",
+          "note": "",
+          "items": [
+            {
+              "name": "Ocha",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Hot",
+                  "amount": 3
+                },
+                {
+                  "label": "Cold",
+                  "amount": 3
+                }
+              ]
+            },
+            {
+              "name": "Yuzu",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Hot",
+                  "amount": 6
+                },
+                {
+                  "label": "Cold",
+                  "amount": 6
+                }
+              ]
+            },
+            {
+              "name": "Mineral Water",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Cold",
+                  "amount": 3
+                }
+              ]
+            },
+            {
+              "name": "Canned Beverages",
+              "description": "Coke, Coke Zero or Sprite.",
+              "prices": [
+                {
+                  "label": "Cold",
+                  "amount": 5
+                }
+              ]
+            },
+            {
+              "name": "Tropical Mango",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Cold",
+                  "amount": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Fresh fruit juice",
+          "sourcePage": "28",
+          "note": "",
+          "items": [
+            {
+              "name": "Lemonade Mint",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Cold",
+                  "amount": 10
+                }
+              ]
+            },
+            {
+              "name": "Orange",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Cold",
+                  "amount": 10
+                }
+              ]
+            },
+            {
+              "name": "Watermelon",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Cold",
+                  "amount": 10
+                }
+              ]
+            },
+            {
+              "name": "Green Apple",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Cold",
+                  "amount": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Coffee",
+          "sourcePage": "28",
+          "note": "",
+          "items": [
+            {
+              "name": "Single Espresso",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Hot",
+                  "amount": 5
+                }
+              ]
+            },
+            {
+              "name": "Double Espresso",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Hot",
+                  "amount": 6
+                }
+              ]
+            },
+            {
+              "name": "Americano",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Hot",
+                  "amount": 7
+                },
+                {
+                  "label": "Cold",
+                  "amount": 7
+                }
+              ]
+            },
+            {
+              "name": "Flat White",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Hot",
+                  "amount": 7
+                }
+              ]
+            },
+            {
+              "name": "Caffe Latte",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Hot",
+                  "amount": 8
+                },
+                {
+                  "label": "Cold",
+                  "amount": 8
+                }
+              ]
+            },
+            {
+              "name": "Vanilla Latte",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Hot",
+                  "amount": 9
+                },
+                {
+                  "label": "Cold",
+                  "amount": 9
+                }
+              ]
+            },
+            {
+              "name": "Cappuccino",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Hot",
+                  "amount": 8
+                },
+                {
+                  "label": "Cold",
+                  "amount": 8
+                }
+              ]
+            },
+            {
+              "name": "Biscoff Latte",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Hot",
+                  "amount": 9
+                },
+                {
+                  "label": "Cold",
+                  "amount": 9
+                }
+              ]
+            },
+            {
+              "name": "Caffe Mocha",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Hot",
+                  "amount": 9
+                },
+                {
+                  "label": "Cold",
+                  "amount": 9
+                }
+              ]
+            },
+            {
+              "name": "Caramel Macchiato",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Hot",
+                  "amount": 9
+                },
+                {
+                  "label": "Cold",
+                  "amount": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Coffee-free",
+          "sourcePage": "28",
+          "note": "",
+          "items": [
+            {
+              "name": "Chocolate",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Hot",
+                  "amount": 8
+                },
+                {
+                  "label": "Cold",
+                  "amount": 8
+                }
+              ]
+            },
+            {
+              "name": "Cinnamon Milk",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Hot",
+                  "amount": 8
+                },
+                {
+                  "label": "Cold",
+                  "amount": 8
+                }
+              ]
+            },
+            {
+              "name": "Iced Irish Chocolate Mint",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Cold",
+                  "amount": 10
+                }
+              ]
+            },
+            {
+              "name": "Iced Chocolate Hazelnut",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Cold",
+                  "amount": 10
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bar",
+      "title": "The in-flight bar",
+      "groups": [
+        {
+          "title": "Beers on board",
+          "sourcePage": "B1",
+          "note": "",
+          "items": [
+            {
+              "name": "Asahi",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 12
+                }
+              ]
+            },
+            {
+              "name": "Tiger",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 12
+                }
+              ]
+            },
+            {
+              "name": "Corona",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 12
+                }
+              ]
+            },
+            {
+              "name": "Bucket of 5",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 50
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Wines",
+          "sourcePage": "B1",
+          "note": "",
+          "items": [
+            {
+              "name": "Tempus Two Silver Series Shiraz",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Glass",
+                  "amount": 12
+                },
+                {
+                  "label": "Bottle",
+                  "amount": 65
+                }
+              ]
+            },
+            {
+              "name": "McGuigan Private Bin Chardonnay",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Glass",
+                  "amount": 12
+                },
+                {
+                  "label": "Bottle",
+                  "amount": 65
+                }
+              ]
+            },
+            {
+              "name": "Zonin Prosecco Special Cuvée",
+              "description": "",
+              "prices": [
+                {
+                  "label": "Glass",
+                  "amount": 12
+                },
+                {
+                  "label": "Bottle",
+                  "amount": 65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The sake flight",
+          "sourcePage": "B1",
+          "note": "",
+          "items": [
+            {
+              "name": "Dassai 45",
+              "description": "",
+              "prices": [
+                {
+                  "label": "300ml",
+                  "amount": 58
+                },
+                {
+                  "label": "720ml",
+                  "amount": 118
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Cocktails at altitude",
+          "sourcePage": "B2",
+          "note": "",
+          "items": [
+            {
+              "name": "Snowball",
+              "description": "Advocaat and sparkling lemonade with a citrus finish.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 14
+                }
+              ]
+            },
+            {
+              "name": "Suntory Highball",
+              "description": "Japanese whisky and sparkling soda.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 18
+                }
+              ]
+            },
+            {
+              "name": "Sakura Lychee Martini",
+              "description": "Cherry blossom and lychee.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 20
+                }
+              ]
+            },
+            {
+              "name": "Strawberry Daiquiri",
+              "description": "Rum, strawberries and citrus.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 20
+                }
+              ]
+            },
+            {
+              "name": "Yuzu Gin Sour",
+              "description": "Gin and yuzu.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 22
+                }
+              ]
+            },
+            {
+              "name": "Mojito",
+              "description": "White rum, mint, lime and soda.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 18
+                }
+              ]
+            },
+            {
+              "name": "Sex on the Beach",
+              "description": "Vodka, peach schnapps, orange and cranberry juice.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 20
+                }
+              ]
+            },
+            {
+              "name": "Shiso Cucumber Cooler",
+              "description": "Shiso and cucumber.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 20
+                }
+              ]
+            },
+            {
+              "name": "Yuzu Margarita",
+              "description": "Classic margarita with Japanese yuzu.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 22
+                }
+              ]
+            },
+            {
+              "name": "Singapore Sling",
+              "description": "Gin-based cocktail with tropical fruit flavours and cherry.",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 22
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
