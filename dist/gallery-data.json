@@ -1,0 +1,58 @@
+[
+  {
+    "id": "aircraft-cabin",
+    "type": "photo",
+    "src": "assets/gallery/aircraft-cabin.webp",
+    "title": "Step inside the cabin",
+    "alt": "Sushi Airways dining room with aircraft-style windows, dark metallic walls and red chairs"
+  },
+  {
+    "id": "salmon-sashimi",
+    "type": "photo",
+    "src": "assets/gallery/salmon-sashimi.webp",
+    "title": "Salmon Belly Sashimi",
+    "alt": "Fresh slices of salmon belly sashimi with wasabi, roe and a yellow flower."
+  },
+  {
+    "id": "california-hand-roll",
+    "type": "photo",
+    "src": "assets/gallery/california-hand-roll.webp",
+    "title": "California Hand Roll",
+    "alt": "Seaweed-wrapped California hand roll with salmon, tamago, cucumber, shiso and sushi rice, beside an aircraft-style window."
+  },
+  {
+    "id": "triple-takeoff-cha-soba",
+    "type": "photo",
+    "src": "assets/gallery/triple-takeoff-cha-soba.webp",
+    "title": "Triple Takeoff Cha Soba",
+    "alt": "Chilled green tea soba served over ice with chicken karaage, gyoza and other Japanese sides."
+  },
+  {
+    "id": "triple-takeoff-cha-soba-2",
+    "type": "photo",
+    "src": "assets/gallery/triple-takeoff-cha-soba-2.webp",
+    "title": "Triple Takeoff Cha Soba with crispy sides",
+    "alt": "Chilled green tea soba with crispy ebi fry, gyoza and other Japanese sides by the restaurant window."
+  },
+  {
+    "id": "soft-shell-crabs-ika-geso-karaage",
+    "type": "photo",
+    "src": "assets/gallery/soft-shell-crabs-ika-geso-karaage.webp",
+    "title": "Soft Shell Crabs and Ika Geso Karaage",
+    "alt": "Overhead view of crispy soft shell crab and fried squid tentacles with leafy salad, dipping sauce and a salmon hand roll."
+  },
+  {
+    "id": "aburi-salmon-mentai",
+    "type": "video",
+    "src": "assets/gallery/aburi-salmon-mentai.mp4",
+    "poster": "assets/gallery/aburi-salmon-mentai-poster.webp",
+    "title": "Aburi Salmon Sushi with Mentai Sauce"
+  },
+  {
+    "id": "aburi-salmon-with-mentai",
+    "type": "video",
+    "src": "assets/gallery/aburi-salmon-with-mentai.mp4",
+    "poster": "assets/gallery/aburi-salmon-with-mentai-poster.webp",
+    "title": "Aburi Salmon with Mentai"
+  }
+]

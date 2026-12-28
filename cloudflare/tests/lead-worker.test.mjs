@@ -20,8 +20,8 @@ let failEmail=false;
 const env={
   LEADS_DB:dbBinding,
   EMAIL:{async send(message){if(failEmail)throw Error('simulated email failure');sent.push(message);}},
-  LEAD_NOTIFICATION_TO:'sushiairways2016@gmail.com',
-  LEAD_NOTIFICATION_FROM:'leads@sushiairways.com',
+  LEAD_NOTIFICATION_TO:'recipient@example.invalid',
+  LEAD_NOTIFICATION_FROM:'sender@example.invalid',
   TURNSTILE_SECRET:'test-secret',
   TURNSTILE_SITE_KEY:'test-public-sitekey',
   ASSETS:{fetch:()=>new Response('static')}
@@ -53,7 +53,7 @@ try {
   assert.equal((await post({email:'demo@example.com',consent:true,token:'bad'})).status,400);
   assert.equal((await post({email:'Demo@example.com',consent:true,token:'good'})).status,200);
   assert.equal(sent.length,1);
-  assert.equal(sent[0].to,'sushiairways2016@gmail.com');
+  assert.equal(sent[0].to,'recipient@example.invalid');
   assert.match(sent[0].text,/demo@example.com/);
   assert.equal(db.prepare('SELECT count(*) AS n FROM email_leads').get().n,1);
   assert.equal(db.prepare('SELECT notification_status AS s FROM email_leads').get().s,'sent');

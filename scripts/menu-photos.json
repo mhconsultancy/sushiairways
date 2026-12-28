@@ -1,0 +1,49 @@
+[
+  {
+    "category": "starters",
+    "group": "Boarding bites",
+    "name": "Ika Geso Karaage",
+    "src": "assets/gallery/soft-shell-crabs-ika-geso-karaage.webp",
+    "alt": "Crispy fried squid tentacles and soft shell crab pictured together with salad and a hand roll.",
+    "caption": "Ika Geso Karaage and Soft Shell Crab, pictured together.",
+    "position": "lower"
+  },
+  {
+    "category": "starters",
+    "group": "Boarding bites",
+    "name": "Soft Shell Crab",
+    "src": "assets/gallery/soft-shell-crabs-ika-geso-karaage.webp",
+    "alt": "Crispy soft shell crab and fried squid tentacles pictured together with salad and a hand roll.",
+    "caption": "Soft Shell Crab and Ika Geso Karaage, pictured together.",
+    "position": "upper"
+  },
+  {
+    "category": "sushi",
+    "group": "Sashimi",
+    "name": "Salmon Belly",
+    "src": "assets/gallery/salmon-sashimi.webp",
+    "alt": "Fresh salmon belly sashimi with wasabi, roe and a yellow flower."
+  },
+  {
+    "category": "sushi",
+    "group": "Nigiri",
+    "name": "Aburi Salmon with Mentai",
+    "src": "assets/gallery/aburi-salmon-mentai-dish.webp",
+    "alt": "Finished torched salmon nigiri topped with lightly browned mentai sauce."
+  },
+  {
+    "category": "sushi",
+    "group": "Hand rolls",
+    "name": "California Hand Roll",
+    "src": "assets/gallery/california-hand-roll.webp",
+    "alt": "California hand roll with salmon, tamago, cucumber, shiso and sushi rice."
+  },
+  {
+    "category": "bowls",
+    "group": "Soba",
+    "name": "Triple Takeoff Cha Soba",
+    "src": "assets/gallery/triple-takeoff-cha-soba-2.webp",
+    "alt": "Chilled green tea soba over ice with crispy Japanese sides.",
+    "caption": "Triple Takeoff Cha Soba, photographed alongside a selection of Japanese sides."
+  }
+]

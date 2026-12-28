@@ -3,6 +3,39 @@
   "priceNote": "All prices are subject to 10% service charge and prevailing government taxes.",
   "categories": [
     {
+      "id": "omakase",
+      "title": "Omakase",
+      "groups": [
+        {
+          "title": "The Captain's Omakase Experience",
+          "sourcePage": "3",
+          "note": "A chef-curated selection of seasonal Japanese ingredients. Booking at least 3 days in advance is highly recommended. A non-refundable 20% deposit is required to secure the reservation.",
+          "items": [
+            {
+              "name": "12-Dish First Class Experience",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 200
+                }
+              ]
+            },
+            {
+              "name": "15-Dish Captain's Signature Experience",
+              "description": "",
+              "prices": [
+                {
+                  "label": "",
+                  "amount": 250
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "starters",
       "title": "Starters, salads & carpaccio",
       "groups": [
@@ -119,7 +152,13 @@
                   "label": "",
                   "amount": 16
                 }
-              ]
+              ],
+              "photo": {
+                "src": "assets/gallery/soft-shell-crabs-ika-geso-karaage.webp",
+                "alt": "Crispy fried squid tentacles and soft shell crab pictured together with salad and a hand roll.",
+                "caption": "Ika Geso Karaage and Soft Shell Crab, pictured together.",
+                "position": "lower"
+              }
             },
             {
               "name": "Soft Shell Crab",
@@ -129,7 +168,13 @@
                   "label": "",
                   "amount": 18
                 }
-              ]
+              ],
+              "photo": {
+                "src": "assets/gallery/soft-shell-crabs-ika-geso-karaage.webp",
+                "alt": "Crispy soft shell crab and fried squid tentacles pictured together with salad and a hand roll.",
+                "caption": "Soft Shell Crab and Ika Geso Karaage, pictured together.",
+                "position": "upper"
+              }
             },
             {
               "name": "Mile High Munchies",
@@ -293,7 +338,11 @@
                   "label": "",
                   "amount": 18
                 }
-              ]
+              ],
+              "photo": {
+                "src": "assets/gallery/salmon-sashimi.webp",
+                "alt": "Fresh salmon belly sashimi with wasabi, roe and a yellow flower."
+              }
             },
             {
               "name": "Amaebi",
@@ -457,7 +506,11 @@
                   "label": "",
                   "amount": 10
                 }
-              ]
+              ],
+              "photo": {
+                "src": "assets/gallery/aburi-salmon-mentai-dish.webp",
+                "alt": "Finished torched salmon nigiri topped with lightly browned mentai sauce."
+              }
             },
             {
               "name": "Salmon Belly",
@@ -778,7 +831,11 @@
                   "label": "",
                   "amount": 10
                 }
-              ]
+              ],
+              "photo": {
+                "src": "assets/gallery/california-hand-roll.webp",
+                "alt": "California hand roll with salmon, tamago, cucumber, shiso and sushi rice."
+              }
             },
             {
               "name": "Tekka Hand Roll",
@@ -1118,7 +1175,12 @@
                   "label": "",
                   "amount": 18
                 }
-              ]
+              ],
+              "photo": {
+                "src": "assets/gallery/triple-takeoff-cha-soba-2.webp",
+                "alt": "Chilled green tea soba over ice with crispy Japanese sides.",
+                "caption": "Triple Takeoff Cha Soba, photographed alongside a selection of Japanese sides."
+              }
             }
           ]
         },
@@ -1194,39 +1256,6 @@
                 {
                   "label": "",
                   "amount": 24
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "omakase",
-      "title": "Omakase",
-      "groups": [
-        {
-          "title": "The Captain's Omakase Experience",
-          "sourcePage": "3",
-          "note": "A chef-curated selection of seasonal Japanese ingredients. Booking at least 3 days in advance is highly recommended. A non-refundable 20% deposit is required to secure the reservation.",
-          "items": [
-            {
-              "name": "12-Dish First Class Experience",
-              "description": "",
-              "prices": [
-                {
-                  "label": "",
-                  "amount": 200
-                }
-              ]
-            },
-            {
-              "name": "15-Dish Captain's Signature Experience",
-              "description": "",
-              "prices": [
-                {
-                  "label": "",
-                  "amount": 250
                 }
               ]
             }

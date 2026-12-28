@@ -17,6 +17,20 @@ for line in source:
     else:
         name,price,*desc=line.split('|');prices=[{'label':p.split(':')[0], 'amount':int(p.split(':')[1])} if ':' in p else {'label':'','amount':int(p)} for p in price.split(';')]
         group['items'].append({'name':name,'description':desc[0] if desc else '', 'prices':prices})
+# Attach approved real photography to exact catalogue rows, never to a similarly named dish.
+photo_entries=json.loads((ROOT/'scripts/menu-photos.json').read_text())
+photo_map={(p['category'],p['group'],p['name']):p for p in photo_entries}
+matched=set()
+for c in cats:
+    for g in c['groups']:
+        for item in g['items']:
+            key=(c['id'],g['title'],item['name'])
+            if key in photo_map:
+                info=photo_map[key]
+                assert (ROOT/'dist'/info['src']).is_file(), info['src']
+                item['photo']={k:v for k,v in info.items() if k not in ('category','group','name')}
+                matched.add(key)
+assert matched==set(photo_map), f'Unmatched photography: {set(photo_map)-matched}'
 # Retain searchable, crawlable HTML and update in one place
 short_labels={'starters':'Starters & salads','sushi':'Sushi & sashimi','grill':'Seafood & grill','bowls':'Rice & noodles','omakase':'Omakase','kids':"Kids’ meals",'dessert':'Desserts','drinks':'Non-alcoholic','bar':'Alcoholic bar'}
 tabs=[('highlights','Highlights'),('all','Dining menu')]+[(c['id'],short_labels[c['id']]) for c in cats]
@@ -36,7 +50,13 @@ for c in cats:
         for item in g['items']:
             price=''.join(f'<span class="price-option">{("<span class=price-label>"+E(p["label"])+"</span>") if p["label"] else ""}<strong>${p["amount"]}</strong></span>' for p in item['prices'])
             desc=f'<p>{E(item["description"])}</p>' if item['description'] else ''
-            rows.append(f'<li class="dish-row"><div class="dish-info"><h5>{E(item["name"])}</h5>{desc}</div><div class="dish-prices">{price}</div></li>')
+            photograph=item.get('photo')
+            thumb=''
+            if photograph:
+                caption=photograph.get('caption',item['name'])
+                position=photograph.get('position','center')
+                thumb=f'<button type="button" class="dish-photo" data-dish-photo="{E(photograph["src"])}" data-photo-caption="{E(caption)}" data-photo-position="{E(position)}" aria-label="View photo of {E(item["name"])}"><img src="{E(photograph["src"])}" alt="{E(photograph["alt"])}" loading="lazy" decoding="async"></button>'
+            rows.append(f'<li class="dish-row">{thumb}<div class="dish-info"><h5>{E(item["name"])}</h5>{desc}</div><div class="dish-prices">{price}</div></li>')
         note=f'<p class="group-note">{E(g["note"])}</p>' if g['note'] else ''
         groups.append(f'<section class="dish-group"><h4>{E(g["title"])}</h4>{note}<ul class="dish-list">{"".join(rows)}</ul></section>')
     bar_note='<p class="category-note">Alcohol is served only to guests aged 18 and above. Please enjoy responsibly.</p>' if c['id']=='bar' else ''

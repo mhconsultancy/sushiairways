@@ -40,6 +40,7 @@ clear.addEventListener('click',()=>{search.value='';updateMenu(active==='bar'?'b
 panel.addEventListener('click',e=>{const btn=e.target.closest('[data-category]');if(btn)chooseMenu(btn.dataset.category,true);});
 function applyMenuRoute(){
   if(location.hash==='#dining-menu')chooseMenu('all');
+  else if(location.hash==='#omakase-menu')chooseMenu('omakase');
   else if(location.hash==='#alcohol-menu')chooseMenu('bar');
   else if(location.hash==='#menu')chooseMenu('highlights');
 }
@@ -165,4 +166,32 @@ form.addEventListener('submit',e=>{
     }
   });
   initialise();
+})();
+
+// Dedicated gallery reservation links open the existing booking form.
+if (location.hash === '#reservation') {
+  trigger = document.querySelector('header [data-reserve]');
+  updateDateLimit();
+  if (!dialog.open) dialog.showModal();
+}
+
+
+// Enlarge the approved menu photographs without leaving the menu or losing the selected category.
+(() => {
+  const viewer=document.querySelector('#dish-photo-viewer');
+  if(!viewer)return;
+  const image=document.querySelector('#dish-photo-image'),caption=document.querySelector('#dish-photo-caption'),close=viewer.querySelector('.gallery-close');
+  let previous;
+  document.querySelector('#catalogue').addEventListener('click',event=>{
+    const button=event.target.closest('[data-dish-photo]');
+    if(!button)return;
+    previous=button;
+    image.src=button.dataset.dishPhoto;
+    image.alt=button.querySelector('img').alt;
+    caption.textContent=button.dataset.photoCaption;
+    viewer.showModal();close.focus();
+  });
+  close.addEventListener('click',()=>viewer.close());
+  viewer.addEventListener('click',event=>{if(event.target===viewer)viewer.close();});
+  viewer.addEventListener('close',()=>{image.removeAttribute('src');previous?.focus();});
 })();

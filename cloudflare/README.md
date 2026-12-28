@@ -2,13 +2,19 @@
 
 This is a deployment option for the existing HTML/CSS/JavaScript site. It uses a Cloudflare Worker with static assets, D1 and the native Email Service binding. It does not require Mailchimp, Brevo, Gmail OAuth, API keys in the browser or an external marketing service.
 
-The notification recipient is **sushiairways2016@gmail.com**. The proposed sender is **leads@sushiairways.com**. You must own and onboard the sending domain in Cloudflare Email Service; change the sender (both the variable and allowlist) if needed. The recipient stays server-side. The free plan supports sending notifications only to verified destination addresses.
+The notification recipient must be the approved Sushi Airways Gmail inbox. Set it in your local, ignored Wrangler configuration. Use a sender on a domain you own and onboard in Cloudflare Email Service. Replace both the sender variable and sender allowlist, and both the recipient variable and destination address. The recipient stays server-side. The free plan supports sending notifications only to verified destination addresses.
 
 ## Deployment in your own Cloudflare account
 
-The steps below are not performed automatically. If a Cloudflare Pages project already serves your domain, deploy and test this Worker separately first. Do not move production DNS or replace the existing site before approval. Only the Worker deployment provides the signup API; uploading the static dist folder alone leaves the signup inactive.
+The steps below are not performed automatically. From the project's `cloudflare` directory, first create your local configuration:
 
-1. In your Cloudflare account, open **Compute > Email Service > Email Sending** and onboard your sending domain. Verify the destination `sushiairways2016@gmail.com` in the account. Complete the verification email yourself. Existing DNS and mail settings should be checked before changing DNS records; do not overwrite existing mail routing.
+```bash
+cp wrangler.example.toml wrangler.toml
+```
+
+Replace `recipient@example.invalid` and `sender@example.invalid` everywhere in your local `wrangler.toml` with your approved Gmail destination and verified sending address. The file is intentionally ignored by Git; keep your Turnstile secret in Cloudflare Secrets, never in Git.  If a Cloudflare Pages project already serves your domain, deploy and test this Worker separately first. Do not move production DNS or replace the existing site before approval. Only the Worker deployment provides the signup API; uploading the static dist folder alone leaves the signup inactive.
+
+1. In your Cloudflare account, open **Compute > Email Service > Email Sending** and onboard your sending domain. Verify your approved Gmail destination in the account. Complete the verification email yourself. Existing DNS and mail settings should be checked before changing DNS records; do not overwrite existing mail routing.
 2. In **Turnstile**, create a site widget for the website host(s) you will actually use. If testing on the workers.dev URL, also allow that test hostname. Copy the public site key into `TURNSTILE_SITE_KEY` in `wrangler.toml`. Keep the secret key private.
 3. In a terminal, from the extracted project's `cloudflare` directory:
 

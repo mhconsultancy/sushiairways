@@ -1,3 +1,7 @@
+@omakase|Omakase
+#The Captain's Omakase Experience|3|A chef-curated selection of seasonal Japanese ingredients. Booking at least 3 days in advance is highly recommended. A non-refundable 20% deposit is required to secure the reservation.
+12-Dish First Class Experience|200
+15-Dish Captain's Signature Experience|250
 @starters|Starters, salads & carpaccio
 #Boarding bites|10
 Rice|3|Steamed short-grain rice.
@@ -124,10 +128,6 @@ Ebi Fry|18
 Gyoza|18
 Beef|22
 Seafood|24
-@omakase|Omakase
-#The Captain's Omakase Experience|3|A chef-curated selection of seasonal Japanese ingredients. Booking at least 3 days in advance is highly recommended. A non-refundable 20% deposit is required to secure the reservation.
-12-Dish First Class Experience|200
-15-Dish Captain's Signature Experience|250
 @kids|Kids' meals
 #Junior Flyers' Club|24|Served with Yakult and dessert.
 Chicken Teriyaki Don|10
