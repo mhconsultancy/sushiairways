@@ -11,6 +11,7 @@
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menuLinks.hidden){closeMenu();menuTrigger.focus();}});
 
   const grid=document.querySelector('#gallery-grid'),buttons=[...document.querySelectorAll('[data-gallery-filter]')],status=document.querySelector('#gallery-status');
+  if(!grid)return; // The privacy page reuses the shared navigation only.
   const empty=document.querySelector('#gallery-empty'),emptyTitle=document.querySelector('#gallery-empty-title'),emptyText=document.querySelector('#gallery-empty-text');
   const dialog=document.querySelector('#gallery-viewer'),photo=document.querySelector('#viewer-image'),title=document.querySelector('#viewer-title'),prev=document.querySelector('#viewer-prev'),next=document.querySelector('#viewer-next');
   let items=[],filter='all',viewerIndex=0,viewerItems=[],returnFocus;

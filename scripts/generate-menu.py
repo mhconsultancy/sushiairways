@@ -82,7 +82,6 @@ if '<!-- MENU-CATALOGUE-START -->' not in html:
     end=html.index('    <aside class="dietary"',start)
     html=html[:start]+'    <!-- MENU-CATALOGUE-START -->\n    <!-- MENU-CATALOGUE-END -->\n'+html[end:]
 html=re.sub(r'(<!-- MENU-CATALOGUE-START -->).*?(<!-- MENU-CATALOGUE-END -->)',lambda m:m.group(1)+render+'    '+m.group(2),html,flags=re.S)
-html=html.replace('Private website concept · Illustrative imagery · Pricing and booking details pending approval','Private website concept · Illustrative imagery · Booking details pending confirmation')
 p.write_text(html)
 (ROOT/'dist/menu-data.json').write_text(json.dumps({'currency':'SGD','priceNote':'All prices are subject to 10% service charge and prevailing government taxes.','categories':cats},ensure_ascii=False,indent=2)+'\n')
 print(f'Generated {sum(len(g["items"]) for c in cats for g in c["groups"])} menu entries in {len(cats)} categories.')

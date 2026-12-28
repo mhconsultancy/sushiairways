@@ -32,6 +32,7 @@ dialog{max-width:min(570px,calc(100% - 32px));width:100%;border:0;border-radius:
 .catalogue-category:not([hidden]) ~ .catalogue-category:not([hidden]){margin-top:40px;padding-top:30px;border-top:1px solid var(--line)}
 .catalogue-category>h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(2.2rem,4vw,3.1rem);color:var(--navy);line-height:1.08;margin-bottom:22px;font-weight:700}
 .category-note,.group-note{font-size:1rem;color:var(--muted);margin:0 0 16px;line-height:1.55}
+[data-menu-category="bar"] .category-note{font-size:.75rem;line-height:1.5}
 .dish-groups{columns:2;column-gap:20px;column-fill:balance}
 .dish-group{min-width:0;border:1px solid var(--line);background:#fff;border-radius:var(--radius);padding:24px;break-inside:avoid;margin:0 0 20px;display:inline-block;width:100%}
 .dish-group h4{font-family:Inter,Arial,sans-serif;color:var(--navy);margin:0 0 14px;font-size:1.08rem;font-weight:700;letter-spacing:.005em;padding-bottom:14px;border-bottom:2px solid var(--red)}
@@ -52,7 +53,7 @@ dialog{max-width:min(570px,calc(100% - 32px));width:100%;border:0;border-radius:
 @media(max-width:740px){.menu-tools{align-items:stretch;flex-direction:column;gap:14px}.menu-search{max-width:none}.category-select{display:flex}.menu-tabs{display:none}.dish-groups{columns:1}.dish-group{padding:18px}.catalogue-category>h3{margin-bottom:16px}#menu-panel .menu-grid{grid-template-columns:1fr}.menu-card-copy .sample-price{margin-top:0}}
 @media(max-width:390px){.dish-row{gap:8px}.dish-group{padding:14px}.dish-prices{max-width:42%}}
 
-.price-terms{margin:0 0 13px;font-size:.9rem;line-height:1.5}
+.price-terms{margin:0 0 13px;font-size:.75rem;line-height:1.5}
 
 /* Main navigation menu disclosure */
 .menu-nav{position:relative}
@@ -80,11 +81,11 @@ dialog{max-width:min(570px,calc(100% - 32px));width:100%;border:0;border-radius:
 .signature-photo-cover img{object-fit:cover;object-position:center 52%}
 .signature-copy{padding:18px 17px 20px;flex:1;border-top:2px solid var(--gold)}
 .signature-card-title{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:10px}
-.signature-card-title h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:.875rem;line-height:1.2}
+.signature-card-title h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(.875rem,1.25vw,1rem);line-height:1.3}
 .signature-price{font-size:.93rem;font-weight:700;white-space:nowrap;color:var(--navy)}
 .signature-copy p{font-size:.9rem;line-height:1.55;color:var(--muted)}
 .signature-bottom{margin-top:24px;display:flex;align-items:center;justify-content:space-between;gap:22px}
-.signature-bottom p{font-size:.78rem;color:var(--muted);max-width:540px}
+.signature-bottom p{font-size:.75rem;line-height:1.5;color:var(--muted);max-width:540px}
 .reviews-section{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#ede7dc;padding-block:60px}
 .reviews-inner{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:40px}
 .reviews-copy p{max-width:520px;color:var(--muted);margin-top:16px}
@@ -132,6 +133,7 @@ dialog{max-width:min(570px,calc(100% - 32px));width:100%;border:0;border-radius:
 .newsletter-consent input{flex-shrink:0;margin-top:3px;accent-color:var(--red-button);width:18px;height:18px}
 .newsletter-privacy,.newsletter-status{font-size:.8rem;line-height:1.5;margin-top:12px;color:var(--muted)}
 .newsletter-privacy a{text-decoration:underline;text-underline-offset:3px}
+.newsletter-status:empty{margin:0}
 .newsletter-status[data-state="error"]{color:#a80f19}.newsletter-status[data-state="success"]{color:#246043}
 #newsletter-turnstile{margin-top:12px;max-width:100%}
 @media(max-width:1050px){.newsletter-field{flex-direction:column}.newsletter-field .btn{width:100%}}
@@ -204,3 +206,20 @@ dialog{max-width:min(570px,calc(100% - 32px));width:100%;border:0;border-radius:
 .review-breakdown div{display:flex;align-items:baseline;gap:5px}
 .review-breakdown dt,.review-breakdown dd{margin:0}
 .review-breakdown dd{font-weight:700;color:var(--navy)}
+
+/* Privacy policy: a readable article using the existing restaurant brand. */
+.footer-privacy-link{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.footer-privacy-link:hover{color:#fff}
+.privacy-intro{background:var(--navy);color:#fff;padding:clamp(40px,6vw,72px) 0}
+.privacy-heading,.privacy-content{max-width:960px}
+.privacy-back{display:inline-block;margin-bottom:20px;color:#e2d3b7;text-decoration:underline;text-underline-offset:3px;font-size:.9rem}
+.privacy-intro h1{font-size:clamp(3rem,6vw,5.25rem);line-height:1.02;letter-spacing:-.025em}
+.privacy-intro p{margin-top:12px;color:#e5e5e3}
+.privacy-content{padding-block:clamp(32px,5vw,64px) 70px}
+.privacy-content section+section{margin-top:32px;padding-top:26px;border-top:1px solid var(--line)}
+.privacy-content h2{font-family:Inter,Arial,sans-serif;font-size:clamp(1.12rem,2vw,1.4rem);line-height:1.4;letter-spacing:0;color:var(--navy);margin:0 0 12px}
+.privacy-content p,.privacy-content li{font-size:1rem;line-height:1.75;color:var(--ink)}
+.privacy-content p+p{margin-top:12px}
+.privacy-content ul{padding-left:1.4em;margin:12px 0}
+.privacy-content li+li{margin-top:5px}
+.privacy-content a{color:var(--red-button);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
